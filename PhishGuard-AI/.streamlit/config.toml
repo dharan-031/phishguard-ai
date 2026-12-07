@@ -1,0 +1,33 @@
+[theme]
+base = "dark"
+primaryColor = "#0284C7"
+backgroundColor = "#070D19"
+secondaryBackgroundColor = "#0F1A2E"
+textColor = "#E2E8F0"
+linkColor = "#38BDF8"
+borderColor = "#1E3A5F"
+codeBackgroundColor = "#0B1426"
+codeTextColor = "#7DD3FC"
+dataframeHeaderBackgroundColor = "#13233E"
+dataframeHeaderTextColor = "#F8FAFC"
+dataframeBorderColor = "#1E3A5F"
+baseRadius = "8px"
+buttonRadius = "8px"
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#38BDF8", "#10B981", "#F59E0B", "#EF4444", "#A78BFA", "#EC4899"]
+
+[theme.sidebar]
+backgroundColor = "#0A1222"
+secondaryBackgroundColor = "#111F38"
+textColor = "#E2E8F0"
+linkColor = "#38BDF8"
+borderColor = "#1E3A5F"
+primaryColor = "#0284C7"
+codeBackgroundColor = "#0F1A2E"
+codeTextColor = "#7DD3FC"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[server]
+headless = true

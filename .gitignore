@@ -1,0 +1,21 @@
+# Python virtual environments
+.venv/
+**/.venv/
+venv/
+env/
+
+# Bytecode & caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Runtime SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
